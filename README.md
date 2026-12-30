@@ -85,6 +85,10 @@ node --test
 
 The end-to-end test runs the real hooks and background process against a fake Discord socket in a temporary folder.
 
+## License
+
+[MIT](LICENSE)
+
 ---
 
 Not affiliated with Anthropic or Discord.
